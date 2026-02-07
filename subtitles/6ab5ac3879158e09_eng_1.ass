@@ -1,0 +1,375 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.75,0:00:01.75,Default,,0,0,0,,What's your name?
+Dialogue: 0,0:00:02.00,0:00:03.00,Default,,0,0,0,,Mireille!
+Dialogue: 0,0:00:05.51,0:00:08.26,Default,,0,0,0,,H-Her stats are incredible.
+Dialogue: 0,0:00:10.01,0:00:13.51,Default,,0,0,0,,Her Leadership and Prowess are both high.
+Dialogue: 0,0:00:13.76,0:00:16.51,Default,,0,0,0,,Her ingenuity is greater than Rosell's!
+Dialogue: 0,0:00:17.02,0:00:19.27,Default,,0,0,0,,And an ambition of 100?!
+Dialogue: 0,0:00:19.27,0:00:21.73,Default,,0,0,0,,Even Licia's is only 80!
+Dialogue: 0,0:00:22.48,0:00:23.48,Default,,0,0,0,,This woman...
+Dialogue: 0,0:00:24.48,0:00:27.98,Default,,0,0,0,,Sh-She's a monster!
+Dialogue: 0,0:00:28.86,0:01:55.86,Default,,0,0,0,,[Title Song Playing]
+Dialogue: 0,0:02:01.25,0:02:03.50,Default,,0,0,0,,Well?\NGonna hire me?
+Dialogue: 0,0:02:03.96,0:02:07.59,Default,,0,0,0,,Um... You're Mireille Grandione, right?
+Dialogue: 0,0:02:07.63,0:02:09.38,Default,,0,0,0,,Wow, you've heard of me?
+Dialogue: 0,0:02:09.51,0:02:12.01,Default,,0,0,0,,Mireille Grandione?\NIt can't be...
+Dialogue: 0,0:02:12.26,0:02:13.26,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:02:13.26,0:02:19.52,Default,,0,0,0,,The name of the former advisor to the late\Ngovernor of Missian, Amador Salemakhia.
+Dialogue: 0,0:02:20.02,0:02:23.52,Default,,0,0,0,,Yeah, that's right!\NI lived with that old guy.
+Dialogue: 0,0:02:23.52,0:02:26.23,Default,,0,0,0,,Wow, she seems awesome.
+Dialogue: 0,0:02:26.23,0:02:28.73,Default,,0,0,0,,Advisor to the late governor of Missian?
+Dialogue: 0,0:02:28.98,0:02:31.73,Default,,0,0,0,,What's someone that important doing here?
+Dialogue: 0,0:02:34.74,0:02:36.74,Default,,0,0,0,,Rosell?\NWhat's the matter?
+Dialogue: 0,0:02:36.74,0:02:37.74,Default,,0,0,0,,Lord Ars!
+Dialogue: 0,0:02:38.24,0:02:40.49,Default,,0,0,0,,You must not hire this woman.
+Dialogue: 0,0:02:40.99,0:02:43.24,Default,,0,0,0,,Her name is infamous.
+Dialogue: 0,0:02:43.75,0:02:47.25,Default,,0,0,0,,Though she was once\Nserved the late governor,
+Dialogue: 0,0:02:47.25,0:02:49.50,Default,,0,0,0,,they say she was driven from the castle.
+Dialogue: 0,0:02:50.00,0:02:53.75,Default,,0,0,0,,Oh, yeah?\NIs that what they say about me?
+Dialogue: 0,0:02:53.97,0:02:57.77,Default,,0,0,0,,Most importantly,\Nshe has a younger brother....
+Dialogue: 0,0:02:57.76,0:03:03.27,Default,,0,0,0,,Tomas Grandione, right hand\Nto our enemy, Prince Vasmarque.
+Dialogue: 0,0:03:04.77,0:03:09.98,Default,,0,0,0,,He's said to be a great general,\Nwith skills that surpass his elder sister's.
+Dialogue: 0,0:03:09.98,0:03:14.48,Default,,0,0,0,,Mireille, his own flesh and blood,\Nmight well be passing information to him.
+Dialogue: 0,0:03:14.99,0:03:17.74,Default,,0,0,0,,S-So she might be a spy?
+Dialogue: 0,0:03:17.99,0:03:19.74,Default,,0,0,0,,What, give his stupid ass intel?
+Dialogue: 0,0:03:19.74,0:03:22.74,Default,,0,0,0,,No way!\NWe don't get along at all.
+Dialogue: 0,0:03:22.74,0:03:25.49,Default,,0,0,0,,So, wait, my brother's with that dude now?
+Dialogue: 0,0:03:26.00,0:03:27.25,Default,,0,0,0,,That's enough out of you.
+Dialogue: 0,0:03:27.75,0:03:30.00,Default,,0,0,0,,Ooh, scary guy.
+Dialogue: 0,0:03:30.00,0:03:34.25,Default,,0,0,0,,Hey, Lynn! I'm not really\Nfeeling a warm welcome here.
+Dialogue: 0,0:03:34.26,0:03:36.51,Default,,0,0,0,,I dunno if these guys are gonna hire me.
+Dialogue: 0,0:03:38.76,0:03:39.76,Default,,0,0,0,,What'll it be?
+Dialogue: 0,0:03:44.14,0:03:45.27,Default,,0,0,0,,Lord Ars!
+Dialogue: 0,0:03:45.27,0:03:47.52,Default,,0,0,0,,I'm sorry, but please turn her away.
+Dialogue: 0,0:03:47.52,0:03:48.52,Default,,0,0,0,,Yes!
+Dialogue: 0,0:03:48.52,0:03:49.48,Default,,0,0,0,,All right!
+Dialogue: 0,0:03:50.23,0:03:51.48,Default,,0,0,0,,I'll hire you!
+Dialogue: 0,0:03:53.73,0:03:55.48,Default,,0,0,0,,L-Lord Ars?
+Dialogue: 0,0:03:55.49,0:03:57.74,Default,,0,0,0,,Did you just say you would hire her?
+Dialogue: 0,0:03:57.74,0:03:59.49,Default,,0,0,0,,It's far too dangerous!
+Dialogue: 0,0:03:59.99,0:04:02.99,Default,,0,0,0,,Nevertheless, she has genuine skill!
+Dialogue: 0,0:04:02.99,0:04:04.24,Default,,0,0,0,,I guarantee it!
+Dialogue: 0,0:04:06.75,0:04:12.01,Default,,0,0,0,,Like with Licia, I don't know exactly\Nwhat her Ambition stat represents.
+Dialogue: 0,0:04:12.00,0:04:14.25,Default,,0,0,0,,I can't be sure\Nit means she's likely to betray.
+Dialogue: 0,0:04:15.01,0:04:17.76,Default,,0,0,0,,And as for her other stats...
+Dialogue: 0,0:04:17.76,0:04:20.76,Default,,0,0,0,,Having her on our side is worth the risk!
+Dialogue: 0,0:04:20.76,0:04:23.01,Default,,0,0,0,,She's just that talented!
+Dialogue: 0,0:04:23.01,0:04:25.01,Default,,0,0,0,,Aw, I'm not that good.
+Dialogue: 0,0:04:25.02,0:04:26.77,Default,,0,0,0,,Shucks, I'm blushin' here.
+Dialogue: 0,0:04:27.27,0:04:30.02,Default,,0,0,0,,We need good people right now.
+Dialogue: 0,0:04:30.02,0:04:30.98,Default,,0,0,0,,Please!
+Dialogue: 0,0:04:31.98,0:04:33.73,Default,,0,0,0,,You heard him.
+Dialogue: 0,0:04:33.73,0:04:36.23,Default,,0,0,0,,If Lord Ars insists...
+Dialogue: 0,0:04:38.49,0:04:39.74,Default,,0,0,0,,Thank you, everyone!
+Dialogue: 0,0:04:39.74,0:04:42.49,Default,,0,0,0,,Does that mean I got the job?
+Dialogue: 0,0:04:44.74,0:04:46.99,Default,,0,0,0,,Pleasure to work with ya!
+Dialogue: 0,0:04:49.25,0:04:51.50,Default,,0,0,0,,Lord Ars! Lord Ars!
+Dialogue: 0,0:04:52.75,0:04:54.50,Default,,0,0,0,,I can't take this any longer!
+Dialogue: 0,0:04:56.26,0:05:00.76,Default,,0,0,0,,I realize that my saying\Nso is the height of impropriety...
+Dialogue: 0,0:05:00.76,0:05:03.76,Default,,0,0,0,,But I do not believe\NMireille is fit to be your retainer.
+Dialogue: 0,0:05:04.26,0:05:08.26,Default,,0,0,0,,I caught her neglecting her duties\Nto sleep the day away yet again!
+Dialogue: 0,0:05:08.77,0:05:11.27,Default,,0,0,0,,There are multiple complaints\Nfrom the training hall
+Dialogue: 0,0:05:11.27,0:05:14.23,Default,,0,0,0,,that she has no interest\Nin giving instructions!
+Dialogue: 0,0:05:14.23,0:05:16.23,Default,,0,0,0,,And when I advised her to straighten up...
+Dialogue: 0,0:05:16.98,0:05:19.73,Default,,0,0,0,,Sometimes you just don't feel like it!
+Dialogue: 0,0:05:19.99,0:05:23.24,Default,,0,0,0,,She had the nerve to say that to me!
+Dialogue: 0,0:05:23.24,0:05:27.74,Default,,0,0,0,,She's a blemish on House Louvent\Nin absolutely every respect!
+Dialogue: 0,0:05:27.74,0:05:28.99,Default,,0,0,0,,Not this again...
+Dialogue: 0,0:05:31.00,0:05:34.50,Default,,0,0,0,,I don't want Mireille tutoring me anymore!
+Dialogue: 0,0:05:34.50,0:05:35.75,Default,,0,0,0,,What now?!
+Dialogue: 0,0:05:36.25,0:05:41.51,Default,,0,0,0,,She said something like, "No more books,"\Nthen took me outside and made me run!
+Dialogue: 0,0:05:42.01,0:05:44.76,Default,,0,0,0,,Is there any point to this?!
+Dialogue: 0,0:05:44.76,0:05:47.51,Default,,0,0,0,,That's for you to figure out!
+Dialogue: 0,0:05:47.51,0:05:50.51,Default,,0,0,0,,What is that even supposed to mean?!
+Dialogue: 0,0:05:50.52,0:05:52.77,Default,,0,0,0,,I think she's just picking on me!
+Dialogue: 0,0:05:52.77,0:05:55.23,Default,,0,0,0,,I'm no good at running!
+Dialogue: 0,0:05:55.23,0:05:58.48,Default,,0,0,0,,What does a strategist\Neven need to run for?!
+Dialogue: 0,0:05:58.98,0:06:00.98,Default,,0,0,0,,I'm exhausted!
+Dialogue: 0,0:06:00.99,0:06:06.50,Default,,0,0,0,,I-I'm sure there's a method to her\Nmadness, but I'll talk to her just in--
+Dialogue: 0,0:06:07.99,0:06:09.24,Default,,0,0,0,,Wh-What's that sound?!
+Dialogue: 0,0:06:09.24,0:06:10.49,Default,,0,0,0,,What was that?
+Dialogue: 0,0:06:10.50,0:06:12.25,Default,,0,0,0,,Are we under attack?!
+Dialogue: 0,0:06:12.25,0:06:14.00,Default,,0,0,0,,Prepare for combat!
+Dialogue: 0,0:06:15.50,0:06:19.25,Default,,0,0,0,,Say, you've got a real talent for magic!
+Dialogue: 0,0:06:19.25,0:06:20.75,Default,,0,0,0,,Color me surprised!
+Dialogue: 0,0:06:21.01,0:06:23.51,Default,,0,0,0,,When I really let loose,\NI can do way better.
+Dialogue: 0,0:06:23.51,0:06:25.26,Default,,0,0,0,,Wow, I wanna see!
+Dialogue: 0,0:06:25.51,0:06:28.51,Default,,0,0,0,,Hold it right there.\NWhat are you two doing?
+Dialogue: 0,0:06:28.89,0:06:32.77,Default,,0,0,0,,Big Sis Mireille said she wanted\Nto see my spells, so I cast one.
+Dialogue: 0,0:06:32.77,0:06:35.77,Default,,0,0,0,,Could you at least try\Nto restrain yourself?!
+Dialogue: 0,0:06:35.77,0:06:38.23,Default,,0,0,0,,Aw, it's no fun if she holds back.
+Dialogue: 0,0:06:38.23,0:06:41.23,Default,,0,0,0,,Then at least warn us\Nbefore you start casting!
+Dialogue: 0,0:06:41.49,0:06:44.74,Default,,0,0,0,,Yeah, should have done that.\NMy bad!
+Dialogue: 0,0:06:45.24,0:06:48.24,Default,,0,0,0,,I'm just glad it wasn't an enemy attack.
+Dialogue: 0,0:06:48.24,0:06:50.49,Default,,0,0,0,,Honestly, please be more careful--
+Dialogue: 0,0:06:53.25,0:06:55.75,Default,,0,0,0,,You're not taking this seriously enough.
+Dialogue: 0,0:06:55.75,0:06:58.00,Default,,0,0,0,,Can't you try to straighten up?
+Dialogue: 0,0:06:58.25,0:07:01.00,Default,,0,0,0,,You're making more work for us!\NWe can't take it!
+Dialogue: 0,0:07:01.00,0:07:02.25,Default,,0,0,0,,That's right!
+Dialogue: 0,0:07:02.26,0:07:06.18,Default,,0,0,0,,Huh? I'm just doing what comes natural.
+Dialogue: 0,0:07:06.18,0:07:09.77,Default,,0,0,0,,I mean, it's kinda hard to change\Nonce you reach a certain age...
+Dialogue: 0,0:07:11.27,0:07:13.02,Default,,0,0,0,,What do you think, kiddo?
+Dialogue: 0,0:07:13.02,0:07:15.02,Default,,0,0,0,,U-Um...
+Dialogue: 0,0:07:16.77,0:07:19.98,Default,,0,0,0,,I-I want us all to work together!
+Dialogue: 0,0:07:19.98,0:07:22.73,Default,,0,0,0,,If this keeps up,\NI might have to do something!
+Dialogue: 0,0:07:22.73,0:07:25.98,Default,,0,0,0,,Aw, really? That's tough.
+Dialogue: 0,0:07:25.99,0:07:28.99,Default,,0,0,0,,I really don't wanna leave this place...
+Dialogue: 0,0:07:28.99,0:07:30.99,Default,,0,0,0,,She doesn't want to leave?
+Dialogue: 0,0:07:30.99,0:07:34.49,Default,,0,0,0,,Despite the hostile environment\Nwith all the complaints?
+Dialogue: 0,0:07:35.50,0:07:37.00,Default,,0,0,0,,Why not?
+Dialogue: 0,0:07:37.25,0:07:43.01,Default,,0,0,0,,No one's taken me in with as much\Ngusto as you did since the old guy.
+Dialogue: 0,0:07:46.01,0:07:48.76,Default,,0,0,0,,I mean, there's lots more to it,
+Dialogue: 0,0:07:48.76,0:07:53.77,Default,,0,0,0,,but I guess I gotta prove myself\Nif I wanna stay here.
+Dialogue: 0,0:07:54.27,0:07:56.77,Default,,0,0,0,,So, how's about a mock battle?
+Dialogue: 0,0:07:57.98,0:08:01.98,Default,,0,0,0,,It's kinda hard for me to show\Nmy stuff outside a proper fight.
+Dialogue: 0,0:08:01.98,0:08:03.73,Default,,0,0,0,,If I impress you in a mock battle,
+Dialogue: 0,0:08:03.82,0:08:05.70,Default,,0,0,0,,I want your\Nstamp of approval as a retainer.
+Dialogue: 0,0:08:05.82,0:08:08.24,Default,,0,0,0,,This is all a bit sudden...
+Dialogue: 0,0:08:08.24,0:08:09.74,Default,,0,0,0,,I like it.
+Dialogue: 0,0:08:10.24,0:08:11.99,Default,,0,0,0,,No, please, Rietz...
+Dialogue: 0,0:08:12.49,0:08:18.00,Default,,0,0,0,,Let's see what a one-time advisor\Nto the governor of Missian has to offer.
+Dialogue: 0,0:08:22.50,0:08:27.25,Default,,0,0,0,,Wh-What should I do?\NThis is really getting out of hand!
+Dialogue: 0,0:08:29.76,0:08:31.26,Default,,0,0,0,,Well...
+Dialogue: 0,0:08:33.01,0:08:35.01,Default,,0,0,0,,Why are you here again, Licia?
+Dialogue: 0,0:08:35.52,0:08:40.02,Default,,0,0,0,,Your most recent letter said\Nyou were going to hold a mock battle,
+Dialogue: 0,0:08:40.02,0:08:41.98,Default,,0,0,0,,so I dropped by to cheer you on!
+Dialogue: 0,0:08:42.23,0:08:44.48,Default,,0,0,0,,Y-You just "dropped by"?
+Dialogue: 0,0:08:44.48,0:08:47.73,Default,,0,0,0,,Hey, so you're the legendary fiancée?
+Dialogue: 0,0:08:47.74,0:08:49.74,Default,,0,0,0,,I've heard tons about you.
+Dialogue: 0,0:08:50.24,0:08:55.25,Default,,0,0,0,,Oh, and Lord Ars has told me\Nall about you in his letters!
+Dialogue: 0,0:08:55.24,0:08:58.74,Default,,0,0,0,,"A strategist who eats our food and\Ndoes no work in exchange," I believe.
+Dialogue: 0,0:08:59.00,0:09:01.25,Default,,0,0,0,,Aw, Ars, that's mean!
+Dialogue: 0,0:09:01.25,0:09:03.46,Default,,0,0,0,,I didn't say that!\NI didn't!
+Dialogue: 0,0:09:03.46,0:09:07.26,Default,,0,0,0,,Though I did say I was struggling\Nwith all the complaints from everyone...
+Dialogue: 0,0:09:08.01,0:09:09.26,Default,,0,0,0,,Of course not!
+Dialogue: 0,0:09:09.26,0:09:12.26,Default,,0,0,0,,You're the only one\Nwho really wanted me here.
+Dialogue: 0,0:09:12.26,0:09:14.01,Default,,0,0,0,,How's about we get married?
+Dialogue: 0,0:09:14.01,0:09:17.51,Default,,0,0,0,,N-No, Mireille, please!\NYou're drunk!
+Dialogue: 0,0:09:21.27,0:09:23.23,Default,,0,0,0,,What was that noise she just made?!
+Dialogue: 0,0:09:23.73,0:09:25.73,Default,,0,0,0,,L-Lord Ars, we should probably get started.
+Dialogue: 0,0:09:25.73,0:09:28.73,Default,,0,0,0,,I will now explain the rules!
+Dialogue: 0,0:09:30.24,0:09:35.25,Default,,0,0,0,,The mock battle will be held\Nbetween two teams of fifty each.
+Dialogue: 0,0:09:35.74,0:09:38.24,Default,,0,0,0,,The location will be a region\Nof the eastern forest.
+Dialogue: 0,0:09:38.25,0:09:40.25,Default,,0,0,0,,It will last until sunset.
+Dialogue: 0,0:09:40.75,0:09:44.50,Default,,0,0,0,,Whichever side "slays" more soldiers wins.
+Dialogue: 0,0:09:45.00,0:09:47.25,Default,,0,0,0,,That said, taking out the enemy general
+Dialogue: 0,0:09:47.25,0:09:50.75,Default,,0,0,0,,or wiping out the entire unit\Nwill mean instant victory.
+Dialogue: 0,0:09:51.22,0:09:55.22,Default,,0,0,0,,We'll be using blunt wooden\Nswords for our weapons.
+Dialogue: 0,0:09:55.26,0:09:59.06,Default,,0,0,0,,You're "slain"\Nif struck in the head or chest,
+Dialogue: 0,0:09:59.22,0:10:01.06,Default,,0,0,0,,so kindly retire from the game after that.
+Dialogue: 0,0:10:01.52,0:10:04.23,Default,,0,0,0,,That should cover it.\NAny questions?
+Dialogue: 0,0:10:04.23,0:10:06.23,Default,,0,0,0,,Can we use magic?
+Dialogue: 0,0:10:06.73,0:10:09.48,Default,,0,0,0,,Flame spells are not allowed.
+Dialogue: 0,0:10:09.48,0:10:11.73,Default,,0,0,0,,That would end the battle instantly.
+Dialogue: 0,0:10:11.74,0:10:14.99,Default,,0,0,0,,Aw, then what'm I supposed to do?
+Dialogue: 0,0:10:14.99,0:10:21.00,Default,,0,0,0,,Instead, I'm handing out a few vials\Nof aqua magia for you to make use of.
+Dialogue: 0,0:10:21.00,0:10:25.00,Default,,0,0,0,,Sound-type and light-type aqua magia, huh?
+Dialogue: 0,0:10:25.25,0:10:31.01,Default,,0,0,0,,These are safer, since you can't attack\Npeople directly with them, but...
+Dialogue: 0,0:10:32.76,0:10:34.26,Default,,0,0,0,,Don't just go and use them!
+Dialogue: 0,0:10:34.76,0:10:38.51,Default,,0,0,0,,I didn't. I just held it a little\Ntoo tight, and it went off.
+Dialogue: 0,0:10:41.02,0:10:43.52,Default,,0,0,0,,Now, how shall we divide the teams?
+Dialogue: 0,0:10:43.52,0:10:48.48,Default,,0,0,0,,I want to see what Mireille can do,\Nso I'd prefer to be on her side, but...
+Dialogue: 0,0:10:53.24,0:10:55.74,Default,,0,0,0,,Why are the rest of you siding with him?!
+Dialogue: 0,0:10:55.74,0:10:57.74,Default,,0,0,0,,The outcome was inevitable.
+Dialogue: 0,0:10:57.74,0:10:58.99,Default,,0,0,0,,Uh-huh!
+Dialogue: 0,0:10:58.99,0:11:01.99,Default,,0,0,0,,One must drive out an unwanted presence!
+Dialogue: 0,0:11:02.00,0:11:02.50,Default,,0,0,0,,Correct?
+Dialogue: 0,0:11:02.50,0:11:03.50,Default,,0,0,0,,Uh-huh!
+Dialogue: 0,0:11:03.50,0:11:06.50,Default,,0,0,0,,I wanna try going up against Big Sis!
+Dialogue: 0,0:11:06.50,0:11:10.00,Default,,0,0,0,,If Lord Ars loses, Mireille gets fired.
+Dialogue: 0,0:11:10.00,0:11:12.50,Default,,0,0,0,,So you newbies can join his team.
+Dialogue: 0,0:11:13.51,0:11:14.76,Default,,0,0,0,,That's not fair!
+Dialogue: 0,0:11:14.76,0:11:15.76,Default,,0,0,0,,Shut up!
+Dialogue: 0,0:11:16.01,0:11:17.26,Default,,0,0,0,,Hang on...
+Dialogue: 0,0:11:17.76,0:11:20.01,Default,,0,0,0,,Mireille, please, say something.
+Dialogue: 0,0:11:20.51,0:11:22.51,Default,,0,0,0,,Eh, sounds fine to me.
+Dialogue: 0,0:11:22.52,0:11:24.27,Default,,0,0,0,,You're drinking again!
+Dialogue: 0,0:11:24.27,0:11:26.02,Default,,0,0,0,,Where did you even get that?!
+Dialogue: 0,0:11:26.77,0:11:28.98,Default,,0,0,0,,Sheesh! Is she even taking this seriously?
+Dialogue: 0,0:11:30.73,0:11:32.48,Default,,0,0,0,,Can I get me a refill?
+Dialogue: 0,0:11:33.24,0:11:36.24,Default,,0,0,0,,The point of this mock battle\Nwas to get everyone to accept her...
+Dialogue: 0,0:11:36.24,0:11:38.99,Default,,0,0,0,,But I think she's just driving\Nan even bigger wedge!
+Dialogue: 0,0:11:39.99,0:11:42.24,Default,,0,0,0,,Well, let's take our positions.
+Dialogue: 0,0:11:42.24,0:11:43.74,Default,,0,0,0,,Yess!
+Dialogue: 0,0:11:56.26,0:11:57.76,Default,,0,0,0,,One, two...
+Dialogue: 0,0:11:57.76,0:12:00.01,Default,,0,0,0,,Do your best!
+Dialogue: 0,0:12:03.02,0:12:06.02,Default,,0,0,0,,Gotta say, these teams\Nare super unbalanced.
+Dialogue: 0,0:12:06.02,0:12:07.02,Default,,0,0,0,,You sure this is okay?
+Dialogue: 0,0:12:07.27,0:12:10.23,Default,,0,0,0,,The strength of House Louvent is its unity.
+Dialogue: 0,0:12:10.23,0:12:12.73,Default,,0,0,0,,We're better off without\Na disruptive force like her.
+Dialogue: 0,0:12:13.23,0:12:14.23,Default,,0,0,0,,Uh-huh!
+Dialogue: 0,0:12:14.74,0:12:16.49,Default,,0,0,0,,You think so?
+Dialogue: 0,0:12:16.49,0:12:19.99,Default,,0,0,0,,I think Big Sis Mireille is\Npretty awesome, personally.
+Dialogue: 0,0:12:23.04,0:12:27.04,Default,,0,0,0,,Charlotte and Licia are\Ndomineering enough as it is...
+Dialogue: 0,0:12:27.50,0:12:32.26,Default,,0,0,0,,If Mireille joins them, our female\Nfaction is gonna be way too scary!
+Dialogue: 0,0:12:34.13,0:12:36.09,Default,,0,0,0,,Rietz! Let's do our best!
+Dialogue: 0,0:12:40.18,0:12:42.77,Default,,0,0,0,,All right, everyone!\NLet's give this our all!
+Dialogue: 0,0:12:43.14,0:12:44.77,Default,,0,0,0,,Sure!
+Dialogue: 0,0:12:47.27,0:12:49.27,Default,,0,0,0,,Do you really think we'll be okay?
+Dialogue: 0,0:12:49.27,0:12:51.23,Default,,0,0,0,,The other team has Rietz...
+Dialogue: 0,0:12:51.73,0:12:54.23,Default,,0,0,0,,Oh, that kid?
+Dialogue: 0,0:12:54.23,0:12:58.48,Default,,0,0,0,,I saw him in training.\NThat Rietz kid is a real monster!
+Dialogue: 0,0:12:58.49,0:13:01.74,Default,,0,0,0,,Gotta wonder what he's doing\Nout here in the sticks.
+Dialogue: 0,0:13:01.74,0:13:04.99,Default,,0,0,0,,Oh, and Charlotte's really\Nsomething else, too.
+Dialogue: 0,0:13:04.99,0:13:08.24,Default,,0,0,0,,I bet she could take out\Na whole squad in a second.
+Dialogue: 0,0:13:08.50,0:13:11.50,Default,,0,0,0,,How'd you score talent like them?
+Dialogue: 0,0:13:11.50,0:13:14.75,Default,,0,0,0,,I just asked them to become my retainers.
+Dialogue: 0,0:13:14.75,0:13:16.75,Default,,0,0,0,,Oh? Nice work!
+Dialogue: 0,0:13:18.76,0:13:23.77,Default,,0,0,0,,Anyway, we're at quite a disadvantage\Nagainst them, aren't we?
+Dialogue: 0,0:13:24.01,0:13:28.27,Default,,0,0,0,,And we've got a team full of greenhorns.
+Dialogue: 0,0:13:28.27,0:13:31.77,Default,,0,0,0,,There's no way we'd win\Nunder normal circumstances.
+Dialogue: 0,0:13:33.48,0:13:35.23,Default,,0,0,0,,You didn't have to come out and say it!
+Dialogue: 0,0:13:35.23,0:13:37.23,Default,,0,0,0,,We know we're at a disadvantage!
+Dialogue: 0,0:13:37.23,0:13:39.23,Default,,0,0,0,,We're doing our best!
+Dialogue: 0,0:13:39.24,0:13:40.74,Default,,0,0,0,,Yeah! Yeah!
+Dialogue: 0,0:13:41.24,0:13:43.24,Default,,0,0,0,,Aw, sorry.
+Dialogue: 0,0:13:43.24,0:13:45.99,Default,,0,0,0,,It's just the truth, though, you know?
+Dialogue: 0,0:13:48.25,0:13:49.25,Default,,0,0,0,,Mireille!
+Dialogue: 0,0:13:49.75,0:13:52.25,Default,,0,0,0,,You shouldn't talk like that.
+Dialogue: 0,0:13:52.25,0:13:55.25,Default,,0,0,0,,It's true that we have our weaknesses...
+Dialogue: 0,0:13:55.25,0:13:57.75,Default,,0,0,0,,Oh, yeah, we got nothing but weaknesses.
+Dialogue: 0,0:13:58.26,0:14:00.51,Default,,0,0,0,,But we're also gonna win.
+Dialogue: 0,0:14:01.63,0:14:06.26,Default,,0,0,0,,We can't change our army,\Nbut we've got infinite strategy.
+Dialogue: 0,0:14:06.51,0:14:10.51,Default,,0,0,0,,We're up against a strong opponent\Nand have no sense of teamwork.
+Dialogue: 0,0:14:10.52,0:14:13.02,Default,,0,0,0,,At a glance,\Neverything's against us, but...
+Dialogue: 0,0:14:13.27,0:14:15.98,Default,,0,0,0,,In another sense,\Nwe've been dealt a lucky hand.
+Dialogue: 0,0:14:18.23,0:14:20.73,Default,,0,0,0,,I don't care that you guys hate me.
+Dialogue: 0,0:14:20.74,0:14:24.99,Default,,0,0,0,,It's not a strategist's job be loved,\Nbut to get you that win.
+Dialogue: 0,0:14:30.50,0:14:32.00,Default,,0,0,0,,It's starting!
+Dialogue: 0,0:14:32.50,0:14:37.26,Default,,0,0,0,,It appears Lord Ars's army\Nhas signaled combat first.
+Dialogue: 0,0:14:39.25,0:14:40.25,Default,,0,0,0,,Is it all set up?
+Dialogue: 0,0:14:40.76,0:14:42.51,Default,,0,0,0,,Just as you asked!
+Dialogue: 0,0:14:43.01,0:14:47.52,Default,,0,0,0,,We'll know the second\Nthe enemy enters our route of advance.
+Dialogue: 0,0:14:49.14,0:14:51.52,Default,,0,0,0,,Then let's go over the plan once more.
+Dialogue: 0,0:14:52.27,0:14:55.52,Default,,0,0,0,,In normal-combat,\Nour opponent stands no chance of victory.
+Dialogue: 0,0:14:55.52,0:15:00.23,Default,,0,0,0,,So there's a strong-chance they'll try\Nto use projectiles and ambush tactics.
+Dialogue: 0,0:15:01.49,0:15:02.57,Default,,0,0,0,,Which is why
+Dialogue: 0,0:15:02.78,0:15:06.99,Default,,0,0,0,,we'll follow standard combat theory\Nand attack their weak force directly.
+Dialogue: 0,0:15:06.99,0:15:07.74,Default,,0,0,0,,Sir!
+Dialogue: 0,0:15:07.74,0:15:12.75,Default,,0,0,0,,We'll divide into two units.\NMy unit will march first.
+Dialogue: 0,0:15:12.75,0:15:19.01,Default,,0,0,0,,The other unit, led by Rosell, will follow\Nbehind us, maintaining a certain distance.
+Dialogue: 0,0:15:19.00,0:15:23.26,Default,,0,0,0,,If Mireille mounts an ambush on you,\Nuse sound magic to call us back.
+Dialogue: 0,0:15:24.01,0:15:26.76,Default,,0,0,0,,We'll be faster than they are,
+Dialogue: 0,0:15:26.76,0:15:30.01,Default,,0,0,0,,so we'll catch up\Nbefore you're wiped out and defeat them.
+Dialogue: 0,0:15:33.14,0:15:35.52,Default,,0,0,0,,That's our plan.
+Dialogue: 0,0:15:36.02,0:15:37.27,Default,,0,0,0,,Anything to add?
+Dialogue: 0,0:15:37.69,0:15:38.98,Default,,0,0,0,,Nothing!
+Dialogue: 0,0:15:40.23,0:15:43.73,Default,,0,0,0,,We've survived many battles together.
+Dialogue: 0,0:15:43.74,0:15:45.99,Default,,0,0,0,,If we fight as we always do,\Nwe'll be just fine.
+Dialogue: 0,0:15:46.74,0:15:48.49,Default,,0,0,0,,And, as we always do...
+Dialogue: 0,0:15:48.74,0:15:50.74,Default,,0,0,0,,Let us seize victory!
+Dialogue: 0,0:15:51.24,0:15:52.49,Default,,0,0,0,,Yes!
+Dialogue: 0,0:15:53.50,0:15:55.25,Default,,0,0,0,,They're moving out!
+Dialogue: 0,0:15:55.91,0:15:57.75,Default,,0,0,0,,They're splitting in two?
+Dialogue: 0,0:15:58.25,0:16:00.25,Default,,0,0,0,,That's quite cautious of them.
+Dialogue: 0,0:16:00.75,0:16:06.01,Default,,0,0,0,,That caution has surely led House Louvent\Nto victory many times before.
+Dialogue: 0,0:16:07.51,0:16:11.51,Default,,0,0,0,,What will Mireille do in response?
+Dialogue: 0,0:16:13.18,0:16:15.77,Default,,0,0,0,,First, let's ascertain the enemy's\Nformation and position.
+Dialogue: 0,0:16:15.77,0:16:16.52,Default,,0,0,0,,Yes, sir!
+Dialogue: 0,0:16:23.48,0:16:25.98,Default,,0,0,0,,They triggered it already.
+Dialogue: 0,0:16:25.99,0:16:27.24,Default,,0,0,0,,That was quick.
+Dialogue: 0,0:16:35.75,0:16:37.75,Default,,0,0,0,,Ah, R-Rietz!
+Dialogue: 0,0:16:38.50,0:16:40.50,Default,,0,0,0,,You're from Mireille's team...
+Dialogue: 0,0:16:41.00,0:16:42.50,Default,,0,0,0,,E-Er...
+Dialogue: 0,0:16:43.00,0:16:46.50,Default,,0,0,0,,Do you think I could join your side?
+Dialogue: 0,0:16:47.01,0:16:49.76,Default,,0,0,0,,Join our side?\NThis has gotta be a trap.
+Dialogue: 0,0:16:50.18,0:16:53.02,Default,,0,0,0,,I can tell you Mireille's strategy.
+Dialogue: 0,0:16:53.76,0:16:56.01,Default,,0,0,0,,I'll hear you out, for now.
+Dialogue: 0,0:16:56.27,0:16:57.02,Default,,0,0,0,,Yes, sir!
+Dialogue: 0,0:16:58.77,0:17:00.52,Default,,0,0,0,,Here's her plan.
+Dialogue: 0,0:17:00.52,0:17:03.98,Default,,0,0,0,,Mireille predicted\Nyou'd split your troops into two units.
+Dialogue: 0,0:17:04.98,0:17:09.49,Default,,0,0,0,,She was going to make her soldiers call out\Nthat a real enemy attack was happening,
+Dialogue: 0,0:17:09.99,0:17:11.99,Default,,0,0,0,,to get you right where she wants you...
+Dialogue: 0,0:17:16.41,0:17:17.50,Default,,0,0,0,,Grin!
+Dialogue: 0,0:17:17.75,0:17:20.75,Default,,0,0,0,,...then ambush the other unit\Nwhen they rushed in to help,
+Dialogue: 0,0:17:21.75,0:17:24.25,Default,,0,0,0,,and use all she's got\Nto take out your general.
+Dialogue: 0,0:17:27.26,0:17:29.76,Default,,0,0,0,,That's her entire plan.
+Dialogue: 0,0:17:30.01,0:17:32.01,Default,,0,0,0,,Lord Ars really went for that?
+Dialogue: 0,0:17:32.01,0:17:34.01,Default,,0,0,0,,He didn't object to it?
+Dialogue: 0,0:17:34.51,0:17:35.51,Default,,0,0,0,,He didn't!
+Dialogue: 0,0:17:36.01,0:17:38.64,Default,,0,0,0,,Please, let me join your team!
+Dialogue: 0,0:17:42.98,0:17:44.73,Default,,0,0,0,,That's not possible.
+Dialogue: 0,0:17:44.73,0:17:47.48,Default,,0,0,0,,As persuasive as Mireille may be,
+Dialogue: 0,0:17:47.48,0:17:50.73,Default,,0,0,0,,Lord Ars would never accept such a plan.
+Dialogue: 0,0:17:51.24,0:17:53.74,Default,,0,0,0,,Do you think so little of him?
+Dialogue: 0,0:17:55.74,0:17:58.74,Default,,0,0,0,,Of course not!\NI was totally lying just now.
+Dialogue: 0,0:18:00.75,0:18:02.50,Default,,0,0,0,,You're absolutely right, Rietz.
+Dialogue: 0,0:18:02.50,0:18:06.25,Default,,0,0,0,,Mireille just asked me to pretend to betray\Nher to get you where she wants you.
+Dialogue: 0,0:18:07.00,0:18:09.75,Default,,0,0,0,,Why admit that to us, your enemy?
+Dialogue: 0,0:18:10.26,0:18:12.76,Default,,0,0,0,,I hate Mireille.
+Dialogue: 0,0:18:12.76,0:18:17.27,Default,,0,0,0,,She comes late to training\Nand pushes her busywork on us!
+Dialogue: 0,0:18:17.26,0:18:20.26,Default,,0,0,0,,I've never once seen\Nher do any decent work!
+Dialogue: 0,0:18:20.77,0:18:22.77,Default,,0,0,0,,I sympathize!
+Dialogue: 0,0:18:23.27,0:18:26.23,Default,,0,0,0,,I know it's not good to hate your allies.
+Dialogue: 0,0:18:26.98,0:18:30.73,Default,,0,0,0,,But I've sworn my loyalty to Lord Ars.
+Dialogue: 0,0:18:30.99,0:18:34.74,Default,,0,0,0,,That's all the more reason\NI can't abide her slovenly attitude.
+Dialogue: 0,0:18:35.74,0:18:38.99,Default,,0,0,0,,I want to betray Mireille.
+Dialogue: 0,0:18:38.99,0:18:41.24,Default,,0,0,0,,So I'll tell you her real plan.
+Dialogue: 0,0:18:44.25,0:18:45.50,Default,,0,0,0,,I see!
+Dialogue: 0,0:18:45.50,0:18:51.01,Default,,0,0,0,,She wants to lure us here and attack us\Non both sides with her unit and Lord Ars's.
+Dialogue: 0,0:18:51.76,0:18:55.01,Default,,0,0,0,,Please pretend to fall for the plan.
+Dialogue: 0,0:18:55.01,0:18:57.76,Default,,0,0,0,,I'm supposed to use sound magic\Nto signal the attack.
+Dialogue: 0,0:18:57.76,0:19:00.51,Default,,0,0,0,,If I don't, her plan will fail.
+Dialogue: 0,0:19:01.85,0:19:05.98,Default,,0,0,0,,Please make wise decisions,\Nfor Lord Ars's sake.
+Dialogue: 0,0:19:07.19,0:19:08.48,Default,,0,0,0,,All right!
+Dialogue: 0,0:19:08.48,0:19:11.98,Default,,0,0,0,,Let me hold your catalyzer just to be safe.
+Dialogue: 0,0:19:12.99,0:19:13.99,Default,,0,0,0,,Take it!
+Dialogue: 0,0:19:16.74,0:19:17.99,Default,,0,0,0,,Detain him!
+Dialogue: 0,0:19:21.25,0:19:23.75,Default,,0,0,0,,Hey! What's this all about?!
+Dialogue: 0,0:19:24.25,0:19:29.00,Default,,0,0,0,,The conspicuousness of your catalyzer\Nmakes me suspect ulterior motives.
+Dialogue: 0,0:19:30.50,0:19:33.00,Default,,0,0,0,,He's got another catalyzer!
+Dialogue: 0,0:19:34.88,0:19:37.51,Default,,0,0,0,,You were planning to lure us there,
+Dialogue: 0,0:19:37.51,0:19:41.01,Default,,0,0,0,,then use your hidden catalyzer to\Ntrigger the sound magic when we arrived.
+Dialogue: 0,0:19:41.27,0:19:43.52,Default,,0,0,0,,N-No! I wasn't--
+Dialogue: 0,0:19:48.23,0:19:49.73,Default,,0,0,0,,Yes! You're right!
+Dialogue: 0,0:19:50.23,0:19:52.23,Default,,0,0,0,,He almost had us fooled.
+Dialogue: 0,0:19:52.99,0:19:55.24,Default,,0,0,0,,But he's also simplified things for us.
+Dialogue: 0,0:19:55.90,0:19:59.99,Default,,0,0,0,,They won't send their soldiers here\Nwithout the sound magic signal.
+Dialogue: 0,0:20:00.74,0:20:03.99,Default,,0,0,0,,Let's get around behind them and strike.
+Dialogue: 0,0:20:04.00,0:20:05.25,Default,,0,0,0,,Sir!
+Dialogue: 0,0:20:08.00,0:20:09.50,Default,,0,0,0,,They're on the move!
+Dialogue: 0,0:20:09.50,0:20:10.75,Default,,0,0,0,,They're so fast!
+Dialogue: 0,0:20:20.68,0:20:23.77,Default,,0,0,0,,Are Rosell and his men keeping up?
+Dialogue: 0,0:20:23.77,0:20:26.77,Default,,0,0,0,,We're moving swiftly,\Nbut I'm sure they are.
+Dialogue: 0,0:20:37.24,0:20:40.99,Default,,0,0,0,,If we take out Lord Ars here, we win.
+Dialogue: 0,0:20:43.74,0:20:44.24,Default,,0,0,0,,Now!
+Dialogue: 0,0:20:52.50,0:20:54.50,Default,,0,0,0,,Hey, nice work!
+Dialogue: 0,0:20:55.01,0:20:57.26,Default,,0,0,0,,Just like I expected.
+Dialogue: 0,0:20:57.59,0:20:59.26,Default,,0,0,0,,Great performance, kid.
+Dialogue: 0,0:21:00.01,0:21:01.76,Default,,0,0,0,,Wh-What's the meaning of this?!
+Dialogue: 0,0:21:01.76,0:21:03.14,Default,,0,0,0,,Where are the other soldiers?!
+Dialogue: 0,0:21:05.14,0:21:07.02,Default,,0,0,0,,You're so loyal and talented.
+Dialogue: 0,0:21:07.02,0:21:08.77,Default,,0,0,0,,And extremely predictable.
+Dialogue: 0,0:21:08.77,0:21:10.98,Default,,0,0,0,,What are you smiling about?
+Dialogue: 0,0:21:11.48,0:21:13.48,Default,,0,0,0,,I don't know what your plan was here...
+Dialogue: 0,0:21:13.98,0:21:16.98,Default,,0,0,0,,But this still ends\Nwhen I take out your general.
+Dialogue: 0,0:21:18.24,0:21:20.74,Default,,0,0,0,,Did you really think you could escape me?
+Dialogue: 0,0:21:21.99,0:21:24.99,Default,,0,0,0,,He's angry!\NRietz is out of his mind with rage!
+Dialogue: 0,0:21:25.62,0:21:27.50,Default,,0,0,0,,Oh, how scary!
+Dialogue: 0,0:21:27.75,0:21:32.26,Default,,0,0,0,,But I've got faith in my speed and stamina.
+Dialogue: 0,0:21:32.50,0:21:35.25,Default,,0,0,0,,Interesting!\NWe've got that in common.
+Dialogue: 0,0:21:35.50,0:21:37.50,Default,,0,0,0,,Okay, then...
+Dialogue: 0,0:21:38.51,0:21:41.01,Default,,0,0,0,,Time to start a game of tag!
+Dialogue: 0,0:21:41.26,0:21:44.51,Default,,0,0,0,,All men... charge!
+Dialogue: 0,0:21:45.76,0:21:52.98,Default,,0,0,0,,I really feel like\Nyou're driving that wedge deeper!
+Dialogue: 0,0:21:55.69,0:23:22.57,Default,,0,0,0,,[Title Song Playing]
+Dialogue: 0,0:23:25.49,0:23:27.49,Default,,0,0,0,,W-We're playing tag with Rietz?!
+Dialogue: 0,0:23:27.49,0:23:29.24,Default,,0,0,0,,There's no way we're gonna win!
+Dialogue: 0,0:23:29.24,0:23:31.24,Default,,0,0,0,,Aw, what's wrong, Ars?
+Dialogue: 0,0:23:31.25,0:23:34.75,Default,,0,0,0,,Mireille! Are you sure\Nthis plan is going to work?!
+Dialogue: 0,0:23:34.75,0:23:36.50,Default,,0,0,0,,Yeah, no idea!
+Dialogue: 0,0:23:36.50,0:23:38.00,Default,,0,0,0,,So it might not?!
+Dialogue: 0,0:23:38.00,0:23:39.50,Default,,0,0,0,,Next time: "Oath"
